@@ -1,0 +1,5 @@
+echo "# Ignore all DLLs
+*.dll
+scripts/
+__pycache__/" > .gitignore
+myenv/ 
